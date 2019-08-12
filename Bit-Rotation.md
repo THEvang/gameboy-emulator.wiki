@@ -1,4 +1,5 @@
-I was confused about what is mean by RRCA - Rotate Right Through Carry Flag.
+**RRCA - Rotate Right Through Carry Flag**
+I was confused about the meaning of this operation since I am not that familiar with bit operations.
 
 By examining multiple sources, I am fairly sure it means the following.
 
@@ -12,4 +13,7 @@ Shifting A gives: 01100110 + (1 falls of the right end)
 
 After operation
 
-Register A = 01100110 Carry Flag = 1    
+Register A = 01100110 Carry Flag = 1
+
+
+ 
