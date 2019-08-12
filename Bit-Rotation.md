@@ -1,6 +1,6 @@
-**RRCA - Rotate Right Through Carry Flag**
+I was confused about the meaning of some of the bit rotation and shifts. Especially those related to the carry flag. Therefore, I have written down an explanation in plain text for each operation. At the moment this is easier for me to understand than the compact notation that is used in most sources. 
 
-I was confused about the meaning of this operation since I am not that familiar with bit operations.
+## RRA
 
 By examining multiple sources, I am fairly sure it means the following.
 
@@ -15,6 +15,18 @@ Shifting A gives: 01100110 + (1 falls of the right end)
 After operation
 
 Register A = 01100110 Carry Flag = 1
+
+## RRCA
+Rotate A right. Old bit 0 to Carry flag. 
+
+In this case you don't append the carry flag to register A.
+
+* Put bit 0 of register A into the carry flag
+* Rotate register A one bit to the right
+
+## RLCA
+* Put bit 7 of register A into the carry flag
+* Rotate register A one bit to the left
 
 
  
